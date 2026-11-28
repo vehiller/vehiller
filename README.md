@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hola, soy Vehiller D'windt 👋
 
-<!--
-**vehiller/vehiller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Scientist en formación | Decision Intelligence & IA Aplicada**
 
-Here are some ideas to get you started:
+Soy un profesional híbrido (técnico-negocio) enfocado en transformar datos en decisiones estratégicas. Actualmente cursando el **Python Data Science Mastery 2.0 IA Edition** de DS4B, donde desarrollo proyectos de forecasting, simulación de escenarios y analítica de negocio con IA como copiloto.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Proyecto Destacado
+**[Simulador de Ventas y Forecasting para Retail Deportivo](https://github.com/vehiller/ds4b-experienc-ia-en-data-science)**
+- Modelo `HistGradientBoostingRegressor` con **R² de 0.885** y **MAPE de 18.8%**.
+- App interactiva desplegada en Streamlit Cloud para simular escenarios de descuentos.
+- Documentación exhaustiva de decisiones técnicas y gobernanza de IA.
+
+#### 🛠️ Stack Tecnológico
+- **Lenguajes:** Python (Pandas, NumPy, Scikit-Learn).
+- **Visualización:** Matplotlib, Seaborn, Streamlit.
+- **IA Aplicada:** Continue, Abacus.AI (Claude), GitHub Copilot.
+- **Control de versiones:** Git, GitHub.
+
+#### 📫 Conéctate conmigo
+- [LinkedIn](https://www.linkedin.com/in/tu-perfil/) *(Añade tu enlace)*
+- [Email](mailto:tu@email.com) *(Añade tu email)*
+
+---
+*"No se trata de predecir el futuro, sino de tomar mejores decisiones con la información correcta."*
+
