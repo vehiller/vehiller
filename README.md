@@ -17,8 +17,8 @@ Soy un profesional híbrido (técnico-negocio) enfocado en transformar datos en 
 - **Control de versiones:** Git, GitHub.
 
 #### 📫 Conéctate conmigo
-- [LinkedIn](https://www.linkedin.com/in/tu-perfil/) *(Añade tu enlace)*
-- [Email](mailto:tu@email.com) *(Añade tu email)*
+- [LinkedIn](https://www.linkedin.com/in/vehiller-d-windt-666027161/) *(Añade tu enlace)*
+- [Email](vehiller@gmail.com) *(Añade tu email)*
 
 ---
 *"No se trata de predecir el futuro, sino de tomar mejores decisiones con la información correcta."*
